@@ -56,7 +56,7 @@ p { margin: 0; text-wrap: pretty; }
 .hero .go { display: grid; justify-items: center; gap: 12px; padding-bottom: 30px; }
 .hero .go p { font-weight: 500; }
 .hill { display: none; }
-@media (min-width: 600px) { .hero .art { object-position: 50% 50%; } }
+@media (min-width: 600px) { .hero .art { object-position: 50% 64%; } }
 @media (min-width: 860px) and (min-aspect-ratio: 11/10) {
   .hero { align-content: center; justify-items: start; text-align: left; min-height: max(620px, 100vh); }
   .hero h1 { margin: 40px 0 0; width: min(500px, 40vw); }
