@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sno-Way Out – Ski, dodge and escape the yeti</title>
 <meta name="description" content="Sno-Way Out is a one-finger mobile skiing game: dodge obstacles, escape the yeti, rescue huskies and compete in the daily challenge. Free on Google Play.">
-<meta name="theme-color" content="#060f29">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#8fcae6">
 <link rel="canonical" href="https://snowayout.onemoregamestudio.com/en/index.html">
 <link rel="alternate" hreflang="es" href="https://snowayout.onemoregamestudio.com/">
 <link rel="alternate" hreflang="en" href="https://snowayout.onemoregamestudio.com/en/index.html">
@@ -22,101 +21,116 @@
 <link rel="icon" type="image/png" href="../assets/icons/favicon-64.png">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/home.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top-float">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Sno-Way Out, home"><img src="../assets/img/icon-192.webp" alt="" width="44" height="44"><span>Sno-Way Out</span></a>
-    <div class="top-right"><div class="lang" role="group" aria-label="Language"><a href="../index.html" hreflang="es" lang="es" aria-label="Español">ES</a><span aria-current="true">EN</span></div><a class="pill" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener">Download</a></div>
-  </div>
+<header class="head">
+  <a class="brand" href="index.html"><img src="../assets/img/icon-192.webp" alt="" width="44" height="44">Sno-Way Out</a>
+  <div><div class="lang" role="group" aria-label="Language"><a href="../index.html" hreflang="es" lang="es" aria-label="Español">ES</a><span aria-current="true">EN</span></div><a class="get" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener">Download</a></div>
 </header>
 <main id="main">
 <section class="hero">
-  <div class="poster" role="img" aria-label="The skier races down a snowy slope while the yeti chases him."></div>
+  <svg class="hill" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true"><path fill="#cfe4f3" d="M0 62C190 8 330 22 520 60s420 40 680-30v210H0z"/><path fill="#e6f3fb" d="M0 128C220 60 420 40 640 66s360 30 560-6v180H0z"/></svg>
+  <picture><source media="(min-width: 860px) and (min-aspect-ratio: 11/10)" srcset="../assets/v2/duo.webp"><img class="art" src="../assets/v2/splash.webp" alt="" fetchpriority="high"></picture>
   <canvas aria-hidden="true"></canvas>
-  <div class="hero-copy">
+  <div>
     <h1><img src="../assets/img/logo.webp" alt="Sno-Way Out" width="720" height="330"></h1>
-    <div class="hero-panel">
-      <p class="tagline">Ski downhill with one finger and don't let the yeti catch you.</p>
-      <div class="cta">
-        <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.500 2.64A1 1 0 0 0 5 3.500z"/></svg><span><small>Get it on</small>Google Play</span></a>
-        <p>Free · No account · English and Spanish</p>
-      </div>
+    <p class="tag">Ski with one finger and don't let the yeti catch you.</p>
+  </div>
+  <div class="go">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.500 2.640A1 1 0 0 0 5 3.500z"/></svg><span><small>Get it on</small>Google Play</span></a>
+    <p>Free, no account, in English and Spanish</p>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="txt">
+    <h2>Try it here, nothing to install</h2>
+    <p class="lead">A short run in your browser with the yeti right behind you. Swipe or move your mouse to ski.</p>
+    <ul class="keys">
+      <li><img src="../assets/icons/tree.webp" alt="" loading="lazy">Dodge trees, rocks and logs.</li>
+      <li><img src="../assets/v2/totem.webp" alt="" loading="lazy">Collect totems and trigger Golden Fever.</li>
+      <li><img src="../assets/icons/yeti.webp" alt="" loading="lazy">Reach the shelter before the yeti does.</li>
+    </ul>
+  </div>
+  <div class="phone">
+    <div class="screen">
+      <video src="../assets/v2/yeti.mp4" poster="../assets/v2/yeti.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <button class="btn" id="jugar" type="button" data-src="../jugar/en.html" data-title="Sno-Way Out playable demo">Play</button>
     </div>
-    <p class="hint"><span>Move your finger or mouse: he follows you</span></p>
+    <button class="close" type="button" aria-label="Close the game">×</button>
   </div>
 </section>
 
-<ul class="chips wrap rv"><li>One-finger controls</li><li>Quick runs</li><li>Worldwide daily challenge</li><li>Versus on one device</li></ul>
-
-<section class="wrap season rv" aria-labelledby="season">
-  <div class="season-card">
-    <span class="eyebrow">Christmas event</span>
-    <h2 id="season">Christmas has come to the mountain</h2>
-    <p class="lead">Santa, the elf and the grump are on the slope. Collect gifts and unlock characters and a sleigh. Until December 31.</p>
-    <div class="season-row">
-      <img src="../assets/chars/gingerbread.webp" alt="Gingerbread man" width="320" height="320" loading="lazy">
-      <img src="../assets/chars/elf.webp" alt="Elf" width="320" height="320" loading="lazy">
-      <img src="../assets/chars/santa.webp" alt="Santa" width="320" height="320" loading="lazy">
-      <img src="../assets/chars/grump.webp" alt="Grump" width="320" height="320" loading="lazy">
-      <img src="../assets/chars/nutcracker.webp" alt="Nutcracker" width="320" height="320" loading="lazy">
-    </div>
+<section class="moments">
+  <h2>Every run ends in a story</h2>
+  <p class="lead">Chases, rescues and very fast exits.</p>
+  <div class="clips">
+    <figure class="clip"><div class="v"><video src="../assets/v2/yeti.mp4" poster="../assets/v2/yeti.webp" width="540" height="675" muted loop playsinline preload="none" aria-label="The yeti never gets tired. If he catches you, you know what's for dinner."></video><span class="sign">Nom nom!</span></div><figcaption>The yeti never gets tired. If he catches you, you know what's for dinner.</figcaption></figure>
+    <figure class="clip"><div class="v"><video src="../assets/v2/fiebre.mp4" poster="../assets/v2/fiebre.webp" width="540" height="675" muted loop playsinline preload="none" aria-label="Collect the totems, turn to gold and send the yeti flying."></video><span class="sign">Golden Fever!</span></div><figcaption>Collect the totems, turn to gold and send the yeti flying.</figcaption></figure>
+    <figure class="clip"><div class="v"><video src="../assets/v2/huskies.mp4" poster="../assets/v2/huskies.webp" width="540" height="675" muted loop playsinline preload="none" aria-label="Rescue the huskies and they will haul the yeti away by sled."></video><span class="sign">Whistle for help!</span></div><figcaption>Rescue the huskies and they will haul the yeti away by sled.</figcaption></figure>
+    <figure class="clip"><div class="v"><video src="../assets/v2/cohete.mp4" poster="../assets/v2/cohete.webp" width="540" height="675" muted loop playsinline preload="none" aria-label="Hop on the rocket and blast down the mountain."></video><span class="sign">Bye, yeti!</span></div><figcaption>Hop on the rocket and blast down the mountain.</figcaption></figure>
   </div>
 </section>
 
-<section class="wrap" aria-labelledby="what">
-  <span class="eyebrow rv">The game</span>
-  <h2 id="what" class="rv">One slope. One yeti. Zero rest.</h2>
-  <p class="lead rv">A run lasts as long as it takes the yeti to catch you. You play with one finger and always want one more.</p>
-  <div class="grid">
-    <article class="card rv big" style="--d:0.00s"><div class="ico"><img src="../assets/icons/tree.webp" alt="" loading="lazy"></div><h3>Dodge everything</h3><p>Trees, rocks, logs, moose, penguins… Swipe and weave past every obstacle on the slope.</p></article>
-    <article class="card rv big" style="--d:0.08s"><div class="ico"><img class="crop" src="../assets/icons/yeti.webp" alt="" loading="lazy"></div><h3>Escape the yeti</h3><p>It shows up out of nowhere and never gets tired. Reach the shelter or get ready to fall.</p></article>
-    <article class="card rv" style="--d:0.16s"><div class="ico"><img src="../assets/icons/husky.webp" alt="" loading="lazy"></div><h3>Rescue huskies</h3><p>Whistle and the dogs come running. Your husky team gets you out of more than one tight spot.</p></article>
-    <article class="card rv" style="--d:0.00s"><div class="ico"><img src="../assets/icons/coin.webp" alt="" loading="lazy"></div><h3>Coins and Fever</h3><p>Grab coins along the slope, chain them and trigger Golden Fever to score even more.</p></article>
-    <article class="card rv" style="--d:0.08s"><div class="ico"><img src="../assets/icons/jacket.webp" alt="" loading="lazy"></div><h3>Outfits your way</h3><p>Jackets, hats, skis, gloves and boots. Mix pieces and show off your skier.</p></article>
-    <article class="card rv big" style="--d:0.16s"><div class="ico"><img src="../assets/icons/star.webp" alt="" loading="lazy"></div><h3>Daily challenge with ranking</h3><p>A new slope every day, the same for everyone. Rack up meters and reach the podium.</p></article>
-    <article class="card rv big" style="--d:0.00s"><div class="ico"><img src="../assets/icons/versus.webp" alt="" loading="lazy"></div><h3>Challenge your friends</h3><p>Share a link and dare a friend to beat your distance on your exact slope, or play together on one screen.</p></article>
+<section class="zones">
+  <div class="top">
+    <div><h2>11 zones, one yeti</h2><p class="lead">From the forest to the volcano, every zone has its own light and its own obstacles.</p></div>
+    <div class="arrows"><button type="button" data-d="-1" aria-label="Previous zone">‹</button><button type="button" data-d="1" aria-label="Next zone">›</button></div>
+  </div>
+  <ul class="strip" tabindex="0" aria-label="11 zones, one yeti">
+    <li><div class="pic"><img src="../assets/v2/zona-0.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Forest</span></div><p>Pines, rocks and logs in the snow.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-1.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Frozen Lake</span></div><p>Ice, water and loose logs.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-8.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Red Forest</span></div><p>Red and pink trees everywhere.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-2.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Snowville</span></div><p>Glowing houses and snowmen.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-5.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Ski Resort</span></div><p>Cones, fences and chairlifts.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-3.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Ice Shelf</span></div><p>Penguins, seals and blizzards.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-7.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Glacier</span></div><p>Blocks and cracks of ice.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-6.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Ice Cave</span></div><p>Crystals glowing in the dark.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-9.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Night Run</span></div><p>Lanterns and campfires to light the way.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-4.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Summit</span></div><p>Huge boulders in the fog.</p></li>
+    <li><div class="pic"><img src="../assets/v2/zona-10.webp" alt="" width="1120" height="980" loading="lazy"><span class="sign">Volcano</span></div><p>Lava where the snow should be.</p></li>
+  </ul>
+</section>
+
+<section class="season">
+  <h2>At Christmas, the yeti isn't the only one after you</h2>
+  <p class="lead">Until January 6, collect gifts on the slope and unlock the grump, the gingerbread man and the nutcracker, plus Santa, the elf and a sleigh.</p>
+  <div class="chasers">
+    <figure><img src="../assets/v2/p-yeti.webp" alt="" width="560" height="560" loading="lazy"><figcaption class="sign">Yeti</figcaption></figure>
+    <figure><img src="../assets/v2/p-grunon.webp" alt="" width="560" height="560" loading="lazy"><figcaption class="sign">Grump</figcaption></figure>
+    <figure><img src="../assets/v2/p-galleta.webp" alt="" width="560" height="560" loading="lazy"><figcaption class="sign">Gingerbread</figcaption></figure>
+    <figure><img src="../assets/v2/p-cascanueces.webp" alt="" width="560" height="560" loading="lazy"><figcaption class="sign">Nutcracker</figcaption></figure>
   </div>
 </section>
 
-<section class="full" aria-labelledby="shots">
-  <span class="eyebrow rv">Screenshots</span>
-  <h2 id="shots" class="rv">See how it plays</h2>
-  <p class="lead rv">Swipe to see more.</p>
-  <div class="shots" tabindex="0" role="region" aria-label="See how it plays">
-    <figure><img src="../assets/img/v18-en-yeti.webp" alt="The yeti chases the skier and a warning shows how many meters are left to the shelter." width="540" height="960" loading="lazy"><figcaption>Run!</figcaption></figure>
-    <figure><img src="../assets/img/v18-en-play.webp" alt="The skier dodges logs and snowballs on the frozen lake." width="540" height="960" loading="lazy"><figcaption>The slope</figcaption></figure>
-    <figure><img src="../assets/img/v18-en-fever.webp" alt="Golden Fever: the golden skier smashes through everything." width="540" height="960" loading="lazy"><figcaption>Golden Fever</figcaption></figure>
-    <figure><img src="../assets/img/v18-en-tutorial.webp" alt="The guide explains what coins are for during the tutorial." width="540" height="960" loading="lazy"><figcaption>Tutorial</figcaption></figure>
-    <figure><img src="../assets/img/v18-en-daily.webp" alt="Daily challenge: podium with the top three and the day's ranking." width="540" height="960" loading="lazy"><figcaption>Daily challenge</figcaption></figure>
-    <figure><img src="../assets/img/v18-en-shop.webp" alt="Shop with outfits, characters, upgrades and items." width="540" height="960" loading="lazy"><figcaption>Shop</figcaption></figure>
-    <figure><img src="../assets/img/v18-en-home.webp" alt="Home screen with the logo, the slope and the Play button." width="540" height="960" loading="lazy"><figcaption>Home</figcaption></figure>
-    <figure class="wide"><img src="../assets/img/v18-en-versus.webp" alt="Versus mode: two players, each on their half of the screen." width="960" height="540" loading="lazy"><figcaption>Versus</figcaption></figure>
-  </div>
+<section class="more">
+  <h2>There is always one more run</h2>
+  <ul>
+    <li><img src="../assets/icons/star.webp" alt="" loading="lazy"><div><h3>Daily challenge</h3><p>A new slope every day, the same one for everybody. Rack up meters and reach the podium.</p></div></li>
+    <li><img src="../assets/icons/versus.webp" alt="" loading="lazy"><div><h3>Challenge your friends</h3><p>Share a link and dare them to beat your distance on your exact slope, or play together on one screen.</p></div></li>
+    <li><img src="../assets/icons/jacket.webp" alt="" loading="lazy"><div><h3>Dress your skier</h3><p>Jackets, hats, skis, gloves and boots. Mix the pieces any way you like.</p></div></li>
+  </ul>
 </section>
 
-<section class="wrap band" aria-labelledby="cta">
-  <div class="card rv">
-    <img class="mascot" src="../assets/chars/guide_yeti.webp" alt="" width="480" height="462" loading="lazy">
-    <h2 id="cta">Dare to ski down?</h2>
-    <p class="lead">It's on Google Play now. Free, no account needed.</p>
-    <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.500 2.64A1 1 0 0 0 5 3.500z"/></svg><span><small>Get it on</small>Google Play</span></a>
+<section class="end">
+  <div>
+    <h2 class="sign">Dare to ski down?</h2>
+    <p class="lead">Free on Google Play. No account needed.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.500 2.640A1 1 0 0 0 5 3.500z"/></svg><span><small>Get it on</small>Google Play</span></a>
   </div>
+  <img src="../assets/v2/yeti-cara.webp" alt="" width="1300" height="1300" loading="lazy">
 </section>
 </main>
 <footer class="foot">
-  <div class="wrap">
-    <nav aria-label="Contact">
-      <a href="privacy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
-      <a href="mailto:hello@onemoregamestudio.com">hello@onemoregamestudio.com</a>
-    </nav>
-    <p>Made by <a href="https://onemoregamestudio.com/">One More Game Studio</a> · © 2026</p>
-    <div class="lang" role="group" aria-label="Language"><a href="../index.html" hreflang="es" lang="es" aria-label="Español">ES</a><span aria-current="true">EN</span></div>
-  </div>
+  <nav aria-label="Contact">
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of use</a>
+    <a href="mailto:hello@onemoregamestudio.com">hello@onemoregamestudio.com</a>
+  </nav>
+  <p>Made by <a href="https://onemoregamestudio.com/">One More Game Studio</a> · © 2026</p>
 </footer>
-<script type="module" src="../assets/site.js"></script>
+<script type="module" src="../assets/home.js"></script>
 </body>
 </html>
