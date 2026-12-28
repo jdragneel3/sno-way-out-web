@@ -6,27 +6,25 @@
 <title>Te retaron en Sno-Way Out</title>
 <meta name="description" content="Supera su distancia en la misma pista de Sno-Way Out.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#060f29">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#8fcae6">
 <link rel="icon" type="image/png" href="assets/icons/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/pages.css">
 </head>
-<body class="reto-page">
-<main id="main" class="wrap reto">
-  <img class="logo" src="assets/img/logo.webp" alt="Sno-Way Out" width="720" height="330">
-  <div class="reto-card">
-    <div class="art"><img src="assets/v2/reto.webp" alt="" width="1120" height="640"></div>
-    <div class="reto-body">
-      <h1 id="title">¡Te han retado!</h1>
-      <p id="who">Alguien quiere que superes su distancia en Sno-Way Out, en su misma pista.</p>
-      <div class="meters" id="meters"></div>
-      <button id="go" class="btn btn-green" type="button">Aceptar el reto</button>
-      <p class="hint" id="hint">Si no tienes el juego, te llevamos a Google Play.</p>
-    </div>
+<body>
+<main id="main" class="duel">
+  <div>
+    <img class="logo" src="assets/img/logo.webp" alt="Sno-Way Out" width="720" height="330">
+    <h1 id="title" class="sign">¡Te han retado!</h1>
+    <p id="who">Alguien quiere que superes su distancia en Sno-Way Out, en su misma pista.</p>
+    <div class="meters sign" id="meters"></div>
+    <button id="go" class="btn" type="button">Aceptar el reto</button>
+    <p class="hint" id="hint">Si no tienes el juego, te llevamos a Google Play.</p>
+    <p><a id="home" class="more" href="index.html">Sno-Way Out</a></p>
   </div>
-  <p class="reto-more"><a id="home" href="index.html">Sno-Way Out</a></p>
+  <img class="art" src="assets/v2/duo.webp" alt="" width="1500" height="1500">
 </main>
 <script>
   const STORE = "https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout";

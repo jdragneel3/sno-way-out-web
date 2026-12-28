@@ -1,4 +1,4 @@
-/* Sno-Way Out - portada (index.html y en/index.html). Las páginas legales y reto.html usan site.css. */
+/* Sno-Way Out - estilo común (colores, botones, cabecera, pie) y portada. Las páginas interiores añaden pages.css. */
 @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
 :root {
   color-scheme: light;
@@ -125,6 +125,17 @@ p { margin: 0; text-wrap: pretty; }
 .chasers img { width: 100%; border-radius: 26px; }
 .chasers .sign { position: absolute; inset: auto 6px 12px; text-align: center; font-size: clamp(1.15rem, 5vw, 1.6rem); -webkit-text-stroke-color: #6d0d14; }
 @media (min-width: 860px) { .chasers { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
+
+/* Clasificación */
+.ranks { display: grid; gap: 44px; align-items: center; justify-items: center; background: var(--sky); }
+.ranks .lead { color: var(--ink); }
+.ranks ul { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 24px; }
+.ranks li { display: grid; grid-template-columns: 68px 1fr; gap: 18px; align-items: center; }
+.ranks li[hidden] { display: none; }
+.ranks li img { width: 68px; height: 68px; object-fit: contain; }
+.ranks .phone { aspect-ratio: 330 / 566; }
+.ranks .screen img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+@media (min-width: 860px) { .ranks { grid-template-columns: 1fr 1.15fr; } .ranks .phone { order: -1; } }
 
 /* Más razones */
 .more ul { list-style: none; margin: 34px 0 0; padding: 0; display: grid; gap: 30px; }

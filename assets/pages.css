@@ -1,0 +1,68 @@
+/* Sno-Way Out - páginas interiores (términos, privacidad y reto). Va después de home.css, de donde salen colores, botones, cabecera y pie. */
+.head { position: sticky; }
+.banner { position: relative; isolation: isolate; overflow: hidden; background: var(--sky); margin-top: -70px; padding-block: 112px 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.banner .txt { align-self: center; }
+.banner h1 { margin: 0 0 16px; font-size: clamp(2.5rem, 10vw, 4.6rem); text-wrap: balance; }
+.banner .lead { color: var(--ink); font-weight: 500; }
+.banner .date { margin-top: 14px; font-weight: 600; font-size: 1rem; }
+.banner .guide { justify-self: center; align-self: end; height: 250px; width: auto; margin-bottom: -14px; }
+.banner .snow { position: absolute; z-index: 1; left: 0; right: 0; bottom: -1px; width: 100%; height: 46px; }
+@media (min-width: 760px) {
+  .banner { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; min-height: 440px; }
+  .banner .txt { padding-bottom: 76px; }
+  .banner .guide { height: 340px; }
+  .banner .snow { height: 80px; }
+}
+
+/* Documento: índice a un lado en pantallas anchas */
+.doc { padding: 36px var(--side) 80px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; }
+.doc article { max-width: 70ch; }
+.doc section { padding: 0; margin-top: 52px; }
+.doc h2 { font-size: clamp(1.6rem, 5vw, 2.15rem); margin-bottom: 14px; }
+.doc h3 { font-size: 1.2rem; margin: 28px 0 6px; }
+.doc p + p { margin-top: 12px; }
+.doc ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.doc article li { position: relative; padding-left: 30px; }
+.doc article li::before { content: ""; position: absolute; left: 3px; top: .5em; width: 13px; height: 13px; border-radius: 50%; background: var(--sky); box-shadow: inset 0 0 0 3px #4c9bc4; }
+.doc article a { font-weight: 600; text-underline-offset: 3px; text-decoration-color: #4c9bc4; text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+.doc code { font: inherit; font-weight: 600; }
+.note { color: var(--soft); font-size: 1rem; }
+.toc { font-weight: 600; }
+.toc strong { display: block; font-size: 1.2rem; margin-bottom: 6px; }
+.toc ol { margin: 0; padding: 0; list-style: none; }
+.toc a { display: flex; align-items: center; min-height: 44px; padding: 6px 14px; margin-inline: -14px; border-radius: 14px; text-decoration: none; line-height: 1.25; }
+.toc a:hover { background: #dcecf7; }
+@media (min-width: 960px) {
+  .doc { grid-template-columns: 250px minmax(0, 1fr); gap: 72px; padding-top: 56px; }
+  .toc { position: sticky; top: 100px; align-self: start; }
+}
+
+/* Lo importante, arriba */
+.doc .brief { margin: 26px 0 0; padding: 28px 26px; border-radius: 28px; background: var(--navy); color: #fff; }
+.doc .brief li::before { background: var(--gold); box-shadow: none; }
+
+/* Reto: una sola pantalla, con la persecución al fondo */
+.duel { padding-inline: var(--side); position: relative; isolation: isolate; overflow: hidden; background: var(--sky); min-height: 100vh; min-height: 100svh; padding-block: 22px 0; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; justify-items: center; text-align: center; }
+.duel .logo { width: min(230px, 56vw); }
+.duel h1 { margin: 18px 0 8px; font-size: clamp(2.3rem, 10.5vw, 4.2rem); }
+.duel #who { max-width: 30ch; font-size: 1.2rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.duel .meters { margin: 10px 0 18px; font-size: clamp(3.6rem, 18vw, 6.4rem); color: var(--gold); }
+.duel .meters:empty { margin: 8px 0; }
+.duel .hint { margin-top: 18px; font-weight: 500; }
+.duel .more { padding: 0; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.duel .art { width: min(620px, 118vw); max-width: none; margin-top: -6px; justify-self: center; z-index: -1; -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+@media (min-width: 860px) and (min-aspect-ratio: 11/10) {
+  .duel { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-content: center; align-items: center; justify-items: start; text-align: left; padding-block: 0; }
+  .duel > div { padding-block: 24px; }
+  .duel .art { width: min(100%, 100vh); margin: 0; align-self: end; }
+}
+.duel .logo, .duel #who { margin-inline: auto; }
+@media (min-width: 860px) and (min-aspect-ratio: 11/10) { .duel .logo, .duel #who { margin-inline: 0; } }
+
+/* El recorte del yeti llega justo a los lados: se difumina con el cielo */
+.banner .guide[src*="yeti"] { -webkit-mask: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); mask: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); }
+@media (max-width: 959px) {
+  .toc ol { display: flex; flex-wrap: wrap; gap: 8px; }
+  .toc a { margin: 0; background: #dcecf7; font-size: .98rem; }
+}
+@media (min-width: 620px) { .duel .art { -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent), linear-gradient(#000 84%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent), linear-gradient(#000 84%, transparent); mask-composite: intersect; } }

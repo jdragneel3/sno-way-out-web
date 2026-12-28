@@ -9,7 +9,7 @@ onScroll();
 
 // Evento de Navidad: del 10 de diciembre al 6 de enero, como en el juego (hora del visitante).
 const now = new Date(), day = (now.getMonth() + 1) * 100 + now.getDate();
-if (day > 106 && day < 1210) $('.season').hidden = true;
+if (day > 106 && day < 1210) document.querySelectorAll('.season, .xmas').forEach((e) => { e.hidden = true; });
 
 // Videos: se cargan y corren solo mientras se ven. Con "movimiento reducido" quedan quietos y con controles.
 const vids = document.querySelectorAll('video');
